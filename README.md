@@ -4,7 +4,9 @@
 
 *a bouquet that never wilts, made entirely of letters*
 
-<img src="bloom.gif" width="520" alt="A bouquet of dark red lilies drawn in text characters, growing and blooming out of black wrapping paper">
+<a href="https://thanmayaarjun.github.io/midnight-lily-bouquet/"><img src="bloom.gif" width="520" alt="A bouquet of dark red lilies drawn in text characters, growing and blooming out of black wrapping paper"></a>
+
+### [🌹 watch it bloom 🌹](https://thanmayaarjun.github.io/midnight-lily-bouquet/)
 
 `. ' * ~ @ ~ * ' .`
 
@@ -33,6 +35,8 @@ Look closely: every petal is made of text characters.
 - **black paper & a plum satin bow**, because presentation matters
 
 ## 🎀 take one home
+
+The easiest way is to [open it here](https://thanmayaarjun.github.io/midnight-lily-bouquet/). To keep your own copy:
 
 1. Download or clone this repo
 2. Open `index.html`
